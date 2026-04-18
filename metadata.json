@@ -1,0 +1,5 @@
+{
+  "name": "GoHealthy",
+  "description": "Aplicação personalizada para gestão e monitorização de saúde e bem estar.",
+  "requestFramePermissions": ["camera", "geolocation"]
+}
